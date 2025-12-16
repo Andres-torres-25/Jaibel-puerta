@@ -1,0 +1,7 @@
+{
+  "name": "Copy of MediGestion Pro - Sistema de Gestión Médica",
+  "description": "Una aplicación integral de gestión de citas médicas con autenticación, control de pacientes, doctores, EPS y reportes detallados, diseñada con una estética de escritorio profesional.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
